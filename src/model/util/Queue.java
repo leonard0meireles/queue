@@ -19,6 +19,10 @@ public class Queue<T> {
         return this.getList().removeFirst();
     }
 
+    public boolean isEmpty(){
+        return (this.getList().size() == 0);
+    }
+
     public List<T> getList() {
         return list;
     }
