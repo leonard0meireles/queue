@@ -15,6 +15,10 @@ public class Queue<T> {
         this.getList().add(item);
     }
 
+    public T remove(){
+        return this.getList().removeFirst();
+    }
+
     public List<T> getList() {
         return list;
     }
