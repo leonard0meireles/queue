@@ -11,4 +11,18 @@ public class Queue<T> {
         this.list = new ArrayList<T>();
     }
 
+    public void add(T item){
+        this.getList().add(item);
+    }
+
+    public List<T> getList() {
+        return list;
+    }
+
+    private void setList(List<T> list) {
+        this.list = list;
+    }
+
+    
+    
 }
