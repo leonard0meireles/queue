@@ -1,7 +1,20 @@
 package application;
 
+import model.util.Queue;
+
 public class Main {
     public static void main(String[] args) {
-        System.out.println("Hello, World!");
+        Queue<String> queue = new Queue<>();
+        System.out.println("Is queue empty? " + queue.isEmpty());
+
+        queue.add("Maria");
+        queue.add("João");
+        queue.add("Ana");
+
+        System.out.println("\nIs queue empty? " + queue.isEmpty());
+        System.out.println("Items: ");
+        while (!queue.isEmpty()) {
+            System.out.println(queue.remove());
+        }
     }
 }
