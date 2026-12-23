@@ -1,7 +1,6 @@
 package model.util;
 
 import java.util.ArrayList;
-import java.util.EmptyStackException;
 import java.util.List;
 import java.util.NoSuchElementException;
 
@@ -32,10 +31,10 @@ public class Queue<T> {
     }
     /**
      * Dequeue the first item from the Queue, otherwise, the item at the {@code start}
-     * and return it. Throws {@code EmptyStackException} if queue is empty.
+     * and return it. Throws {@code NoSuchElementException} if queue is empty.
      * 
      * @return T item dequeued from the {@code start}
-     * @throws EmptyStackException if the queue is empty
+     * @throws NoSuchElementException if the queue is empty
      */
     public T remove(){
         if(this.isEmpty()){
@@ -46,11 +45,11 @@ public class Queue<T> {
 
     /**
      * Returns the first element of the queue, otherwise, at the {@code start} of the
-     * queue without dequeuing it. Throws {@code EmptyStackException} if queue is
+     * queue without dequeuing it. Throws {@code NoSuchElementException} if queue is
      * empty.
      * 
      * @return T item at the {@code start}
-     * @throws EmptyStackException if the queue is empty
+     * @throws NoSuchElementException if the queue is empty
      */
     public T peek(){
         if(this.isEmpty()){
