@@ -77,7 +77,7 @@ public class Queue<T> {
         return (this.getList().size() == 0);
     }
 
-    public List<T> getList() {
+    private List<T> getList() {
         return list;
     }
 
