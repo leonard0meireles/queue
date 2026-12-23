@@ -23,6 +23,13 @@ public class Queue<T> {
         return this.getList().removeFirst();
     }
 
+    public T peek(){
+        if(this.isEmpty()){
+            throw new NoSuchElementException();
+        }
+        return this.getList().getFirst();
+    }
+
     public boolean isEmpty(){
         return (this.getList().size() == 0);
     }
