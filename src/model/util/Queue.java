@@ -29,6 +29,10 @@ public class Queue<T> {
         }
         return this.getList().getFirst();
     }
+    
+    public int count(){
+        return this.getList().size();
+    }
 
     public boolean isEmpty(){
         return (this.getList().size() == 0);
