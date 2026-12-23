@@ -2,6 +2,7 @@ package model.util;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.NoSuchElementException;
 
 public class Queue<T> {
 
@@ -16,6 +17,9 @@ public class Queue<T> {
     }
 
     public T remove(){
+        if(this.isEmpty()){
+            throw new NoSuchElementException();
+        }
         return this.getList().removeFirst();
     }
 
