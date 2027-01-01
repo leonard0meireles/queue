@@ -36,7 +36,7 @@ public class Queue<T> {
      */
     public T remove(){
         if(this.isEmpty()){
-            throw new NoSuchElementException("The list is empty");
+            throw new NoSuchElementException("The queue is empty");
         }
         return this.list.removeHead();
     }
@@ -51,7 +51,7 @@ public class Queue<T> {
      */
     public T peek(){
         if(this.isEmpty()){
-            throw new NoSuchElementException("The list is empty");
+            throw new NoSuchElementException("The queue is empty");
         }
         return this.list.get(0);
     }
