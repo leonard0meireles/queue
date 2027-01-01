@@ -1,7 +1,5 @@
 package model.util;
 
-import java.util.ArrayList;
-import java.util.List;
 import java.util.NoSuchElementException;
 
 
@@ -15,10 +13,10 @@ import java.util.NoSuchElementException;
  */
 public class Queue<T> {
 
-    private List<T> list;
+    private DoublyLinkedList<T> list;
 
     public Queue(){
-        this.list = new ArrayList<T>();
+        this.list = new DoublyLinkedList<T>();
     }
 
     /**
@@ -27,7 +25,7 @@ public class Queue<T> {
      * @param item to be in queue
      */
     public void add(T item){
-        this.getList().add(item);
+        this.list.addAtEnd(item);
     }
     /**
      * Dequeue the first item from the Queue, otherwise, the item at the {@code start}
@@ -38,9 +36,9 @@ public class Queue<T> {
      */
     public T remove(){
         if(this.isEmpty()){
-            throw new NoSuchElementException();
+            throw new NoSuchElementException("The list is empty");
         }
-        return this.getList().removeFirst();
+        return this.list.removeHead();
     }
 
     /**
@@ -53,9 +51,9 @@ public class Queue<T> {
      */
     public T peek(){
         if(this.isEmpty()){
-            throw new NoSuchElementException();
+            throw new NoSuchElementException("The list is empty");
         }
-        return this.getList().getFirst();
+        return this.list.get(0);
     }
     
     /**
@@ -64,7 +62,7 @@ public class Queue<T> {
      * @return the number of {@code items} does the queue contains
      */
     public int count(){
-        return this.getList().size();
+        return this.list.getSize();
     }
 
     /**
@@ -73,17 +71,7 @@ public class Queue<T> {
      * @return if the queue is empty
      */
     public boolean isEmpty(){
-        return (this.getList().size() == 0);
+        return (this.list.getSize() == 0);
     }
-
-    private List<T> getList() {
-        return list;
-    }
-
-    private void setList(List<T> list) {
-        this.list = list;
-    }
-
-    
     
 }
