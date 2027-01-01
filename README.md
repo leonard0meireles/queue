@@ -2,7 +2,7 @@
 
 # Queue
 
-Implementation of Queue from zero, as practice of Data Structures in Java.
+Implementation of Queue using `java.util.ArrayList`, as practice of Data Structures in Java.
 
 ## Technologies
 - Java 25 LTS

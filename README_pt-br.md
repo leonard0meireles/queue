@@ -2,7 +2,7 @@
 
 # Fila
 
-Implementação da Fila do zero, como prática de estrutura de dados em Java.
+Implementação da Fila usando `java.util.ArrayList`, como prática de estrutura de dados em Java.
 
 ## Tecnologias
 - Java 25 LTS
